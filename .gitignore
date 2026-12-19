@@ -1,0 +1,15 @@
+# Datasets from the course labs are not included
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated charts
+*.jpg
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
